@@ -1,0 +1,7 @@
+{
+  "name": "DiaLogic",
+  "description": "Mastering dialects with logic. Efficient Korean learning for English speakers through pattern recognition and AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
