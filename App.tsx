@@ -1,5 +1,6 @@
 
 import React, { useState, useRef, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Home from './pages/Home';
 import HangulPage from './pages/Hangul';
 import GrammarPage from './pages/Grammar';
@@ -99,6 +100,7 @@ const App: React.FC = () => {
 
   return (
     <div className="min-h-screen flex flex-col md:flex-row bg-[#f9fafb] transition-all duration-300 overflow-x-hidden">
+      <Analytics />
       {showTabletAdvice && (
         <div className="fixed top-4 left-1/2 -translate-x-1/2 z-[600] bg-indigo-600 text-white px-6 py-2 rounded-full text-xs font-bold shadow-2xl animate-bounce">
           🔄 Turn your tablet horizontally!
